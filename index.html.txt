@@ -1,0 +1,148 @@
+index.html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>I’m Sorry 💗</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Comic Sans MS', cursive;
+  }
+
+  .card {
+    background: white;
+    width: 90%;
+    max-width: 380px;
+    padding: 30px 22px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    animation: fadeIn 1s ease;
+  }
+
+  h1 {
+    color: #ff6f91;
+    font-size: 24px;
+    margin-bottom: 10px;
+  }
+
+  p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-top: 15px;
+    display: none;
+  }
+
+  button {
+    margin-top: 25px;
+    background: #ff6f91;
+    color: white;
+    border: none;
+    padding: 14px 24px;
+    font-size: 16px;
+    border-radius: 14px;
+    cursor: pointer;
+  }
+
+  .heart {
+    font-size: 40px;
+    animation: beat 1.5s infinite;
+    margin-bottom: 10px;
+  }
+
+  @keyframes beat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <div class="heart">💗</div>
+  <h1 id="title"></h1>
+
+  <p id="msg1">
+    I know I hurt you, and I hate that I did.
+    That was never my intention.
+  </p>
+
+  <p id="msg2">
+    I take full responsibility for my mistake.
+    You matter to me more than my ego.
+  </p>
+
+  <p id="msg3">
+    I’m learning, I’m listening,
+    and I genuinely want to do better.
+  </p>
+
+  <p id="msg4">
+    I hope you can forgive me —
+    not because you have to,
+    but because I truly mean this apology. 💕
+  </p>
+
+  <button onclick="showNext()">Tap to continue 🤍</button>
+</div>
+
+<script>
+  // ✏️ CHANGE NAMES HERE
+  const theirName = "Zee";
+  const yourName = "Fasih";
+
+  document.getElementById("title").innerText =
+    `I’m sorry, ${Meri jaan!!} 🥺`;
+
+  const messages = [
+    document.getElementById("msg1"),
+    document.getElementById("msg2"),
+    document.getElementById("msg3"),
+    document.getElementById("msg4")
+  ];
+
+  let index = 0;
+
+  function showNext() {
+    if (index < messages.length) {
+      messages[index].style.display = "block";
+      index++;
+    } else {
+      document.body.innerHTML = `
+        <div style="
+          height:100vh;
+          display:flex;
+          align-items:center;
+          justify-content:center;
+          text-align:center;
+          font-family:'Comic Sans MS',cursive;
+          background:linear-gradient(135deg,#fbc2eb,#a6c1ee);
+        ">
+          <h1 style="color:white;font-size:28px;">
+            With sincerity,<br>
+            ${Fasih} 🤍
+          </h1>
+        </div>
+      `;
+    }
+  }
+</script>
+
+</body>
+</html>
